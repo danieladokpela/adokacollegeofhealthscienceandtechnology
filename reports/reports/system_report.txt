@@ -1,0 +1,18 @@
+======== SYSTEM REPORT ========
+
+Date and Time: Wed Dec 03 2025 07:54:15 GMT+0000 (Greenwich Mean Time)
+
+----- SYSTEM INFORMATION -----
+Uptime: 47h 15m 40s
+Total Memory: 7.69 GB
+Free Memory: 0.67 GB
+CPU Model: Intel(R) Core(TM) i3-1005G1 CPU @ 1.20GHz
+CPU Cores: 4
+CPU Load Average (1m, 5m, 15m): 0.00, 0.00, 0.00
+User Home Directory: C:\Users\DANIEL
+
+----- BATTERY INFORMATION -----
+Battery Percentage: 97%
+Charging Status: Unknown
+
+================================

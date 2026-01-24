@@ -1,0 +1,254 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adoka College of Health</title>
+      <link rel="stylesheet" href="ACOHSTLogin.css">
+    </head>
+    <body>
+      <div class="navbar">
+      <nav>
+        <input type="checkbox" id="menu-toggle" class="menu-toggle">
+        <label for="menu-toggle" class="menu-icon">
+          <span class="icon"></span>
+        </label>
+    <ul class="nav-list">
+        <!-- Logo added here -->
+      <li class="logo">
+        <img src="CH10.jpg" alt="Adoka College Logo" width="60" height="50">
+      </li>
+      <li> 
+        <a href="aboutACOHST.html">About</a>
+      </li>
+      <li>
+        <a href="contacts.html">Contact</a>
+      </li>
+      <li>
+        <a href="admissionformACOHST.html">Admission</a>
+      </li>
+      <li><form action="/search" method="get">
+      <input type="text" placeholder="search" required>
+      <button type="submit">search</button>
+    </form>
+    </li>
+    </ul>
+      </nav>
+      </div>
+<hr>
+<div id="about"></div>
+<div id="contact"></div>
+<div id="home"></div>
+<br>
+  <!-- <main> -->
+<video autoplay muted loop playsinline id="bgVideo">
+<source src="unilive.mp4" type="video/mp4">
+</video>
+<br>
+<!--the logo of the college-->
+<!-- <div><img src="CH10.jpg" alt="" width="285" height="260" align="right"></div> -->
+
+
+    <form id="signupForm" class="glass-card" method="post" autocomplete="on">
+    <h3>Student's Portal</h3>
+    <label for="first_name">First Name</label>
+    <input type="text" id="first_name" name="first_name" minlength="2" maxlength="50" placeholder="Enter First Name" required />
+    <br/>
+    <label for="last_name">Last Name</label>
+    <input type="text" id="last_name" name="last_name" minlength="2" maxlength="50" placeholder="Enter Last Name" required />
+    <br/>
+    <label for="phone_number">Phone Number</label>
+    <input id="phone_number" name="phone_number" type="tel" pattern="^[0-9+\-\s()]{6,20}$" placeholder="+233 24 000 0000" required />
+    <br/>
+    <label for="dob">Date of Birth</label>
+    <input type="date" id="dob" name="dob" min="1990-01-01" max="2010-01-01" required /><br/>
+    <label for="country">Country</label> 
+    <select id="country" name="country" required>
+      <option value="">
+        --Select Your Country
+      </option>
+      <option value="Ghana">
+        Ghana
+      </option>
+      <option value="Togo">
+        Togo
+      </option>
+      <option value="Benin">
+        Benin
+      </option>
+      <option value="Nigeria">
+        Nigeria
+      </option>
+      <option value="France">
+        France
+      </option>
+      <option value="USA">
+        USA
+      </option>
+    </select><br>
+    <!-- lga -->
+     <label for="lga">L.G.A</label> 
+    <select id="lga" name="lga">
+      <option value="">
+        --Select Your Local Government
+      </option>
+      <option value="Otukpo">
+        Otukpo
+      </option>
+      <option value="Naka">
+        Naka
+      </option>
+      <option value="Makurdi">
+        Makurdi
+      </option>
+      <option value="Ohimini">
+        Ohimini
+      </option>
+      <option value="Agatu">
+        Agatu
+      </option>
+      <option value="Obi">
+        Obi
+      </option>
+    </select><br>
+    <!-- <section id="account"></section>
+    <section id="contact"></section> -->
+    <label for="email">Email</label> <input type="email" id="email" name="email" placeholder="Enter your Email Address"><br>
+    <label for="password">Password</label> 
+    <input type="password" id="password" name="password" minlength="5" maxlength="25" placeholder="Enter your Password" required><br>
+    <label for="confirm_password">Confirm Password</label> 
+    <input type="password" id="confirm_password" name="confirm_password" minlength="5" maxlength="25" placeholder="Confirm your Password" required>
+  <div>
+  <button type="submit" style="width: 70px; height: 45px;">SignUp</button>
+
+  <button 
+  type="button" 
+  style="width: 70px; height: 45px;"
+  onclick="window.location.href='Login.html';">
+  Log in
+</button>
+
+  <!-- <button type="reset" style="width: 70px; height: 45px;">Reset</button> -->
+  <br></div>
+</form>
+    <!-- </main> -->
+        <footer>
+           <div>
+          <img src="/CH10.jpg"
+            alt="Adoka College of Health Science" 
+          style= "width: 80%;
+              height: 40%;
+              object-fit: cover;
+              filter: brightness(100%);
+              border-radius: 50%;
+              max-width: 250px; "
+          />
+        </div>
+          <a href="https://www.facebook.com/profile.php?id=61571521209626">Daniel Adokpela</a> 
+          <div id="menu" align="middle" >
+          <a href="#home">HOME</a> | 
+          <a href="#contact">CONTACT</a> | 
+          <a href="#about">ABOUT</a>
+        </div>
+        <div class="footercontent">
+        <h3><i>Community Health Care is our Concern</i></h3>
+        </div>
+        <address>
+        <p>
+        <em>
+          <strong>&copy;2025 Adoka College of Health Science and Technology.All Rights Reserved &reg;
+          </strong>
+        </em>
+        </p>
+        </address>
+        </footer>  
+    <!-- <script src="script2.js"></script>  -->
+  <!-- SIGNUP SCRIPT -->
+  <!-- SIGNUP JS -->
+<script>
+const form = document.getElementById("signupForm");
+
+form.addEventListener("submit", async (e) => {
+  e.preventDefault();
+
+  if (!form.checkValidity()) {
+    form.reportValidity();
+    return;
+  }
+
+  const password = form.password.value.trim();
+  const confirmPassword = form.confirm_password.value.trim();
+
+  if (password !== confirmPassword) {
+    alert("Passwords do not match");
+    return;
+  }
+
+  const data = {
+    first_name: form.first_name.value.trim(),
+    last_name: form.last_name.value.trim(),
+    phone: form.phone_number.value.trim(),
+    dob: form.dob.value,
+    country: form.country.value,
+    lga: form.lga.value,
+    email: form.email.value.trim(),
+    password
+  };
+
+  try {
+    const response = await fetch("http://localhost:5000/api/signup", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify(data),
+    });
+
+    let result;
+    try {
+      result = await response.json();
+    } catch (jsonErr) {
+      console.error("Failed to parse JSON:", jsonErr);
+      result = null;
+    }
+
+    console.log("Signup response:", result); // <-- log response for debugging
+
+    if (!response.ok) {
+      alert(result?.error || result?.message || "Signup failed");
+      return;
+    }
+
+    // AUTO LOGIN
+    const loginResponse = await fetch("http://localhost:5000/api/login", {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        username: data.email,
+        password: data.password,
+      }),
+    });
+
+    let loginResult;
+    try {
+      loginResult = await loginResponse.json();
+    } catch (jsonErr) {
+      console.error("Failed to parse login JSON:", jsonErr);
+      loginResult = null;
+    }
+
+    console.log("Login response:", loginResult); // <-- log login result
+
+    if (loginResult?.token) {
+      localStorage.setItem("token", loginResult.token);
+      alert("Signup successful! Redirecting...");
+      window.location.href = "dashboard.html";
+    } else {
+      alert("Signup successful, but auto-login failed.");
+    }
+  } catch (err) {
+    console.error("Network or fetch error:", err);
+    alert("Network error. Please ensure backend is running at http://localhost:5000/");
+  }
+});
+</script>
+
+</body>
+</html>

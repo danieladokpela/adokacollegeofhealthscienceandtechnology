@@ -1,0 +1,189 @@
+
+
+.footer {
+  background-color: darkslategray;
+  backdrop-filter: blur(30px);
+  color: whitesmoke;
+
+  /* width: 100%;         */
+  margin: 0;          
+  /* margin: 10% auto 0 auto; */
+  width: 111%;
+  margin-left: -5.6%;
+  margin-right: 5.6%;
+  margin-bottom: -32px;
+  margin-top: 20px;
+
+  padding: 40px 20px;
+
+  height: 700px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+
+  border-radius: 0;
+  box-shadow: 0 0 8px transparent;
+
+  font-family: "Sitka Text Semibold";
+  font-size: 18px;
+  line-height: 1.5em;
+}
+
+.footer:hover {
+  background-color: rgb(59, 99, 99); /* your hover color */
+  transition: all 0.3s ease-in-out;
+  box-shadow: 0 0 10px 5px rgba(0, 0, 0, 0.2);
+}
+
+.footer-section {
+  padding: 10px;
+  /* text-align: center; */
+  text-align: justify;
+  color: whitesmoke;
+}
+
+.footer-section:first-child {
+  margin-top: -20px; /* optional adjust if spacing looks off */
+}
+
+
+.footer-logo {
+  /* width: 160px; */
+  /* height: 160px; */
+  width: 220px 5%;
+  height: 180px;
+  margin-top: 0px;
+  margin-bottom: -40px;
+
+  border-radius: 50%;
+  object-fit: cover;
+
+    grid-column: 1 / -1;   /* center across the entire footer grid */
+  justify-self: center;  /* center horizontally */
+}
+
+.footer-title {
+  font-size: 20px;
+  margin: 12px 0;
+  font-weight: bold;
+  border-left: 4px solid whitesmoke;
+  padding-left: 10px;
+}
+
+
+/* QUICK LINKS + DEPARTMENTS */
+.footer-links {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-links li {
+  margin: 8px 0;
+}
+
+/* LINKS STYLING (uses your gold + hover styles) */
+.footer-links a {
+  color: gold;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 20px;
+  padding: 3px 8px;
+  display: inline-block;
+  transition: 0.3s linear;
+}
+
+.footer-links a:hover {
+  font-style: italic;
+  background: linear-gradient(145deg, #000, rgb(59, 99, 99), #b000);
+  color: gold;
+  box-shadow: 0 0 15px rgba(0,0,0,0.4);
+  border-top: 1px solid rgba(255,255,255,0.3);
+  border-left: 1px solid rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+  border-radius: 15px 15px 0 0;
+}
+
+
+/* SOCIAL ICONS */
+.social-icons {
+  font-size: 30px;
+  display: flex;
+  /* justify-content: center; */
+  justify-content: flex-start; /* shift icons to the left */
+  align-items: center;
+  gap: 20px; 
+  padding-left: 10%;
+}
+
+.social-icons a {
+  color: gold;
+  transition: 0.3s;
+  display: inline-flex; /* prevents vertical stacking inside */
+  align-items: center;
+}
+
+.social-icons a:hover {
+  transform: scale(1.2);
+  color: whitesmoke;
+}
+
+
+/* BOTTOM BAR */
+.footer-bottom {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding-top: 20px;
+
+  margin-bottom: 50px;
+  padding-bottom: 20px;
+
+  border-top: 1px solid whitesmoke;
+    background-color: #000;
+    background-size: 100%;
+
+  margin: 0;           
+  margin: 10% auto 0 auto; 
+  width: 107%;
+  margin-left: -5.6%; 
+  margin-right: 5.6%;
+  margin-top: -40px; 
+}
+
+.footer-bottom p {
+  color: gold;
+  font-weight: 600;
+}
+
+
+/* SCROLL TO TOP BUTTON */
+.scroll-top-btn {
+  position: fixed;
+  bottom: 25px;
+  right: 25px;
+  background: gold;
+  color: black;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+  transition: 0.2s ease;
+}
+
+.scroll-top-btn:hover {
+  background: #fff700;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .footer {
+    text-align: center;
+  }
+
+  .social-icons {
+    justify-content: center;
+  }
+}

@@ -1,0 +1,409 @@
+:root{
+    --primary-color:black;
+    --secondary-color: gold;
+
+    --default-text-color:#fff;
+    --font-family:"Sitka Text Semibold";
+    --base-fontsize:22px;
+    --text-spacing:1.5em;
+    --body-padding-top: 50px;
+    --body-padding-bottom: 50px;
+    --body-padding-left: 50px;
+    --body-padding-right: 50px;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+/* dancing glasscard on hover effect */
+@keyframes panBG {
+  0%, 100% { background-position: 50% 50%; }
+  30% { background-position: 20% 70%; }
+  60% { background-position: 80% 40%; }
+}
+
+.crystal-btn span {
+  font-family: 'Exo', sans-serif;
+  font-size: 2rem;
+  font-weight: 600;
+  color: #f5efef;
+  opacity: 0.5;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.glass-card:hover {
+  transform: scale(1.1);
+  animation: alternate 0.6s ease-in-out;
+  animation-duration: 3s;
+  animation-delay: 0.8s;
+
+  background: "linear-gradient(145deg, #141414ff,rgba(27, 32, 32, 1), #131313ff)";
+  box-shadow: "0 4px 15px rgba(0, 0, 0, 0.6)";
+}
+
+.glass-card label:hover {
+  transform: scale(1.1);
+}
+
+.glass-card input:hover {
+  transform: scale(1.1);
+}
+
+.glass-card select:hover {
+  transform: scale(1.1);
+}
+
+.glass-card button:hover {
+  background-color:blue;
+  transform: scale(1.1);
+  color: ivory;
+}
+
+.glass-card::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: radial-gradient(circle, rgba(255,255,255,0.2), transparent 70%);
+  transform: translateX(-100%) rotate(25deg);
+  transition: transform 1.2s ease;
+}
+
+.glass-card:hover::before {
+  transform: translateX(100%) rotate(25deg);
+}
+
+/* end of dancing glasscard on hover effect */
+body {
+    font-family: var(--font-family);
+    color: var(--default-text-color); 
+    font-size: var(--base-fontsize);
+    line-height: var(--text-spacing); 
+    animation: panBG 20s ease-in-out infinite;
+}
+
+/* heading text colors */
+h1 {
+    color: var(--secondary-color);
+    font-size: 32px;
+    font-weight: 800;
+}
+h2 {
+    color: var(--secondary-color);
+    font-weight: 700;
+}
+/* end of heading text colors */
+hr{
+    border:none;
+    height: 0.1px;
+    background-color: darkslategray;
+}
+/* the nav head edits */
+nav{
+    background-color:darkslategray;
+    position: fixed;
+    backdrop-filter: blur(30px); /* navbar blur effect for heading */
+    border-radius: 30px;
+    width: 100%;
+    height: 8%;
+    padding: 5px;
+    top: 0;
+    left: 0;
+    right: 50px;
+    z-index: 1;
+} 
+/* change the nav head color of the hover */
+nav:hover {
+    background-color:rgb(59, 99, 99);
+    transition: ease-in-out;
+    box-shadow: 0 0 10px 5px transparent;
+}
+/* background school video */
+#bgVideo{
+    position:fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    min-width: 120%;
+    min-height: 100%;
+    object-fit:cover;
+    z-index: -1;
+    width:120%;
+    filter: contrast(160%) brightness(100%) blur(30px);
+}
+ol li{
+    margin: 2%;
+    line-height: 5px;
+}
+nav ul{
+    display: flex;
+    padding-left: 10px;
+    list-style: none;
+}
+nav a{
+    text-decoration: none;
+    color: #fff;
+    justify-content: center;
+    font-size: 22px;
+    text-transform: uppercase;
+    margin-right: 5px;
+    font-weight: bold;
+    transition: .3s linear;
+    border-radius: 22px;
+}
+nav li{
+    margin:0 3px;
+    list-style: none;
+    display:inline-block;
+}
+nav input{
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    border-radius: 10px;
+    padding: 0.25rem 0.5rem;
+    color: black;
+    /* width: 150px; */
+} 
+   /* twitter like Glow on nav input */
+nav input:hover {
+    box-shadow: 0 0 10px rgba(29, 161, 242, 0.9),
+                0 0 20px rgba(29, 161, 242, 0.7),
+                0 0 30px rgba(29, 161, 242, 0.5);
+    border-color: #1DA1F2;
+    transition: all 0.3s ease-in-out;
+}
+
+/* form box and container */
+.glass-card h3 { 
+    /* students details */
+    text-align: center;
+    color: var(--secondary-color);
+    text-transform: uppercase;
+}
+/* form textbox */
+.glass-card input,
+.glass-card select { 
+    display: inline-block;
+    width: 200px;
+    height: 30px;
+    border: 2px solid #dfdfdf;
+    backdrop-filter: blur(20px);
+    padding: 5PX 8PX;
+    margin-bottom: 10px;
+    border-radius: 6px;
+    vertical-align: middle;
+    text-align: center;
+
+    /* Twitter-like glow */
+    box-shadow: 0 0 5px rgba(47, 79, 79, 0.863),
+              0 0 15px rgba(1, 15, 17, 0.801),
+              0 0 25px rgba(30, 159, 240, 0.473);
+    transition: all 0.3s ease-in-out;
+}
+
+/* Glow on focus */
+.glass-card input:focus,
+.glass-card select:focus {
+    outline: none;
+    box-shadow: 0 0 10px rgba(29, 161, 242, 1),
+              0 0 25px rgba(29, 161, 242, 0.8),
+              0 0 40px rgba(29, 161, 242, 0.6);
+    border-color: #1DA1F2;
+}
+
+/* glass card form elements movement */
+.glass-card {
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  color: #ffff;
+  animation: fadeInUp 0.6s ease-out;
+  width: 90%;
+  text-align: center;
+  position: relative;
+  z-index: 0;
+
+  max-width: 450px;
+  border-radius: 18px;
+  margin: 0 auto; /* horizontally centered */
+
+  margin-top: 20px;
+  background-color:rgb(57, 94, 94);
+
+  /* MOVING GLASSCARD EFFECT */
+  border-radius: 50px;
+  border: 1px solid rgba(61, 61, 61, 0.76);
+  /* background: transparent; */
+  backdrop-filter: blur(12px) contrast(1.1) brightness(1) saturate(1);
+  transition: all 0.6s ease;
+  /* position: relative; */
+  overflow: hidden;
+  cursor: pointer;
+}
+
+
+/* form label */
+.glass-card label {
+  margin-bottom: 6px;
+  display: inline-block;
+  width:100px; /* smaller label width */
+  /* margin: 10px 10px 10px 0; */
+  vertical-align:middle;
+  font-weight:bold;
+  color: white;
+  font-size: 18px; /* reduce text size */
+  line-height: 1.4;
+  font-family:'Baskerville Old Face';
+  text-align: justify;
+}
+.glass-card input::placeholder {
+  color: #000;
+}
+/* search button */
+nav button{
+    border: none;
+    border-radius: 7px;
+    position: static;
+    border-width: 6px 4 6;
+    padding: 5px 10px;
+    text-align: center;
+    cursor: pointer;
+}
+
+/* footer contents colors and properties */
+
+footer {
+  background-color: darkslategray;
+  color: white;
+  position: relative; /* ensures it flows normally below content */
+  width: 100%;
+  padding: 20px 10px;
+  text-align: center;
+  box-shadow: 0 0 8px transparent, 0 0 10px darkslategray, 0 0 10px darkgray;
+  border-radius: 5px;
+  margin-top: 40px;
+}
+
+.footercontent .p {
+  position: relative;
+  display: flex;
+}
+
+nav ul li:last-child{
+    margin-left:auto;
+}
+li a:hover{
+    color:#ffff;
+    background-color: #271813;
+}
+nav button:hover{
+    color:#fff;
+    background-color: blue;
+    cursor: pointer;
+}
+
+/* form button */
+.glass-card button {
+    border-radius: 20px; 
+    padding: 5px 10px;
+    font-size: 14px;
+    /* position: relative;*/
+    color: black;
+    text-align: center;
+    cursor: pointer;
+    margin: 10px auto; /* centers button adds vertical spacing */
+    display:inline-block;
+    border-width: 6px 4px 4px 6px;
+    border-color:darkslategray;
+}
+
+/* nav hover color */
+.navbar a:hover {
+    color: var(--secondary-color);
+}
+/* footer links color */
+footer a {
+    color: var(--secondary-color);
+    text-decoration: none;
+    transition: .3s linear;
+    border-radius: 20px;
+    font-weight: bold;
+}
+/* footer hover color */
+footer a:hover {
+    color: var(--secondary-color);
+    background-color: black;
+    margin:0 10px;
+    list-style: none;
+    display:ruby;
+}
+footer:hover {
+    background-color:rgb(59, 99, 99);
+    transition: ease-in-out;
+    box-shadow: 0 0 10px 5px transparent;
+}
+
+/* Glow on hover */
+.glass-card input:hover,
+.glass-card select:hover {
+    box-shadow: 0 0 10px rgba(29, 161, 242, 0.9),
+                0 0 20px rgba(29, 161, 242, 0.7),
+                0 0 30px rgba(29, 161, 242, 0.5);
+    border-color: #1DA1F2;
+    transition: all 0.3s ease-in-out;
+}
+
+/* COLLEGE OF HEALTH LOGO */
+nav ul li.logo img {
+    height: 40px;
+    width: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    /* margin-right: 15px; */
+    margin-left: 25px;
+}
+
+/* menu toggle */
+.menu-toggle {
+  display: flex;
+  font-size: 35px;
+  color:#fff;
+  cursor: pointer;
+  position:absolute;
+  /* position of checkmark */
+  right:-12px; 
+  top:10px;
+  z-index: 1000;
+}
+.menu-icon {
+  display: flex;
+  font-size: 32px;
+  cursor: pointer;
+  color: white;
+  position: absolute;
+  /* right: 20px; *position of menu-icon */
+  top: 18px;
+  z-index: 1100; 
+}
+
+.menu-icon .icon {
+  display: inline-block;
+  transition: all 0.8s;
+}
+.menu-icon .icon::before {
+  content: "\2630"; /* unicode for hamburger */
+  font-size: 32px;
+}
+.menu-toggle:checked + .menu-icon .icon::before {
+  content: "\2716"; /* unicode for X X*/
+  font-size: 32px;
+}

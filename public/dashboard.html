@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Dashboard - Adoka College</title>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f3f3f3;
+    }
+
+    .topbar {
+      background: darkslategray;
+      color: white;
+      padding: 15px 20px;
+      text-align: center;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    .dashboard-container {
+      margin: 40px auto;
+      max-width: 900px;
+      background: white;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    h2 {
+      color: darkslategray;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .profile-box {
+      background: #eee;
+      padding: 15px;
+      border-radius: 10px;
+      margin: 20px 0;
+    }
+
+    .label {
+      font-weight: bold;
+      color: darkslategray;
+    }
+
+    #logoutBtn {
+      width: 100%;
+      padding: 12px;
+      background: crimson;
+      border: none;
+      color: white;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 18px;
+      margin-top: 20px;
+    }
+
+    #logoutBtn:hover {
+      background: darkred;
+    }
+
+    .loading {
+      text-align: center;
+      font-size: 20px;
+      padding: 20px;
+      color: gray;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="topbar">
+    ADOKA COLLEGE OF HEALTH — STUDENT DASHBOARD
+  </div>
+
+  <div class="dashboard-container">
+
+    <h2>Welcome to Your Dashboard</h2>
+
+    <div id="loading" class="loading">Loading your profile...</div>
+
+    <div id="profile" style="display:none;">
+      <div class="profile-box">
+        <p><span class="label">Name:</span> <span id="name"></span></p>
+        <p><span class="label">Email:</span> <span id="email"></span></p>
+        <p><span class="label">Phone:</span> <span id="phone"></span></p>
+        <p><span class="label">Role:</span> <span id="role"></span></p>
+      </div>
+
+      <button id="logoutBtn">Logout</button>
+    </div>
+
+  </div>
+
+  <script>
+    // CHECK IF USER IS LOGGED IN
+    const token = localStorage.getItem("token");
+    if (!token) {
+      window.location.href = "Login.html"; // redirect to login
+    }
+
+    // FETCH USER DETAILS
+    async function loadDashboard() {
+      try {
+        const response = await fetch("http://localhost:5000/api/dashboard", {
+          method: "GET",
+          headers: {
+            "Authorization": "Bearer " + token
+          }
+        });
+
+        const data = await response.json();
+
+        if (!response.ok) {
+          alert("Session expired! Login again.");
+          localStorage.removeItem("token");
+          window.location.href = "Login.html";
+          return;
+        }
+
+        // HIDE LOADING
+        document.getElementById("loading").style.display = "none";
+        document.getElementById("profile").style.display = "block";
+
+        // FILL PROFILE
+        document.getElementById("name").textContent = data.user.first_name + " " + data.user.last_name;
+        document.getElementById("email").textContent = data.user.email || "No email";
+        document.getElementById("phone").textContent = data.user.phone || "No phone";
+        document.getElementById("role").textContent = data.user.role.toUpperCase();
+
+      } catch (error) {
+        alert("Error loading dashboard!");
+      }
+    }
+
+    loadDashboard();
+
+    // LOGOUT BUTTON
+    document.getElementById("logoutBtn").addEventListener("click", () => {
+      localStorage.removeItem("token");
+      window.location.href = "Login.html";
+    });
+  </script>
+
+</body>
+</html>

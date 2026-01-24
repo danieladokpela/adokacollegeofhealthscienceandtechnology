@@ -1,0 +1,61 @@
+.card-container {
+  /* display: flex; */
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  border: 1px solid #ccc;
+  padding: 10px;
+  width: 380px;
+  border-radius: 20px;
+  height: 320px;
+
+  background-color: transparent;
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  animation: fadeInUp 0.3s ease forwards;
+}
+h4 {
+  color: black;
+  font-style: italic;
+  font-size: 1.5rem; 
+}
+
+.card:hover {
+  transform: scale(1.1);
+  background-color:"transparent";
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+
+  animation: "alternate 0.6s ease-in-out";
+  animation-duration: "3s";
+  animation-delay: "0.6s";
+}
+
+.card img {
+  width: 340px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 20px 20px 0 0;
+  transition: transform 0.3s ease;
+}
+
+.card:hover img {
+  transform: scale(1.1);
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* .card {
+  animation: fadeInUp 0.3s ease forwards;
+} */
