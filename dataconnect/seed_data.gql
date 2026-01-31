@@ -1,0 +1,48 @@
+mutation CreateDemoData @transaction @auth(level: USER_EMAIL_VERIFIED) {
+  user_insertMany(data: [
+    {
+      id: "550e8400-e29b-41d4-a716-446655440000",
+      displayName: "demouser1",
+      email: "demouser1@example.com",
+      role: "student"
+    },
+    {
+      id: "550e8400-e29b-41d4-a716-446655440001",
+      displayName: "demouser2",
+      email: "demouser2@example.com",
+      role: "teacher"
+    }
+  ])
+  course_insertMany(data: [
+    {
+      id: "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+      teacherId: "550e8400-e29b-41d4-a716-446655440001",
+      name: "Introduction to Health",
+      description: "An introductory course to health studies.",
+      courseCode: "HLTH101"
+    },
+    {
+      id: "f4e3d2c1-b6a5-0498-3210-fedcba9876543210",
+      teacherId: "550e8400-e29b-41d4-a716-446655440001",
+      name: "Advanced Health Studies",
+      description: "An advanced course to health studies.",
+      courseCode: "HLTH301"
+    }
+  ])
+  enrollment_insertMany(data: [
+    {
+      studentId: "550e8400-e29b-41d4-a716-446655440000",
+      courseId: "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+      enrollmentDate: "2024-09-01"
+    }
+  ])
+    assignment_insertMany(data: [
+    {
+      courseId: "a1b2c3d4-e5f6-7890-1234-567890abcdef",
+      title: "Midterm 1",
+      description: "Midterm 1 assignment",
+      dueDate: "2024-10-15T12:00:00Z",
+      maxPoints: 100
+    }
+  ])
+}

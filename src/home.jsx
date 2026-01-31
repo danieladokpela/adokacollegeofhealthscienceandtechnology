@@ -420,9 +420,10 @@ objectFit: "cover",
           e.target.style.color = "gold";
         }}
         onMouseOut={(e) => {
-          e.target.style.backgroundColor = "black";
-          e.target.style.color = "whitesmoke";
-        }}
+  e.target.style.backgroundColor = "black";
+  e.target.style.color = "whitesmoke";
+}}
+
 
           // onClick={() => {scrollToTop(); navigate("/glasscard");}}
           onClick={() => {

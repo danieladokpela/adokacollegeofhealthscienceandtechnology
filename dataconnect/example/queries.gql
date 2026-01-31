@@ -1,0 +1,26 @@
+mutation CreateNewUser($displayName: String!, $email: String!, $role: String!) @auth(level: USER) {
+  user_insert(data: {displayName: $displayName, email: $email, role: $role})
+}
+
+query ListAllCourses @auth(level: PUBLIC, insecureReason: "This operation is safe to expose to the public") {
+  courses {
+    id
+    name
+    courseCode
+    description
+  }
+}
+
+mutation EnrollUserInCourse($studentId: UUID!, $courseId: UUID!) @auth(level: USER) {
+  enrollment_insert(data: {studentId: $studentId, courseId: $courseId, enrollmentDate_expr: "request.time"})
+}
+
+query GetAssignmentsForCourse($courseId: UUID!) @auth(level: USER) {
+  assignments(where: {courseId: {eq: $courseId}}) {
+    id
+    title
+    description
+    dueDate
+    maxPoints
+  }
+}
