@@ -3,6 +3,7 @@ import React, { useState, useEffect, useRef } from "react";
 import Cards from "./cards";
 import "./cards.css"
 import './App.css'
+
 // import { useNavigate } from "react-router-dom";
 import { useNavigate } from "react-router-dom";
 import { motion } from "framer-motion";
@@ -26,7 +27,7 @@ export default function Home() {
   const cards = [
     {
       title: "Administrative Block",
-      image: "images/school3.jpg",
+      image: "/images/school3.jpg",
       description: "Adoka College of Health Science"
     },
 // 
@@ -64,37 +65,37 @@ export default function Home() {
 // 
     {
       title: "Graduate",
-      image: "images/graduate2.jpg",
+      image: "/images/graduate2.jpg",
       description: "A recent graduate"
     },
     {
       title: "Graduate",
-      image: "images/graduate3.jpg",
+      image: "/images/graduate3.jpg",
       description: "Adoka College of Health Science"
     }, 
     {
       title: "Community Health Students",
-      image: "images/cohstudents1.jpg",
+      image: "/images/cohstudents1.jpg",
       description: "Adoka College of Health Science"
     },
     {
       title: "Community Health Students",
-      image: "images/cohstudents2.jpg",
+      image: "/images/cohstudents2.jpg",
       description: "Adoka College of Health Science"
     },
     {
       title: "Community Health Students",
-      image: "images/cohstudents3.jpg",
+      image: "/images/cohstudents3.jpg",
       description: "Adoka College of Health Science"
     },
     {
       title: "School environment",
-      image: "images/school2.jpg",
+      image: "/images/school2.jpg",
       description: "Adoka College of Health Science"
     },
     {
       title: "School environment",
-      image: "images/school1.jpg",
+      image: "/images/school1.jpg",
       description: "Adoka College of Health Science"
     },
     // {
@@ -104,7 +105,7 @@ export default function Home() {
     // },
     {
       title: "School Logo",
-      image: "images/CH10.jpg",
+      image: "/images/CH10.jpg",
       description: "Adoka College of Health Science Logo"
     },
 
@@ -115,22 +116,22 @@ export default function Home() {
     // },
     {
       title: "Enterance",
-      image: "images/gate2.jpg",
+      image: "/images/gate2.jpg",
       description: "Enterance"
     },
     {
       title: "Graduate",
-      image: "images/graduate1.jpg",
+      image: "/images/graduate1.jpg",
       description: "A recent graduate"
     },
     {
       title: "Administrative Block",
-      image: "images/school3.jpg",
+      image: "/images/school3.jpg",
       description: "Adoka College of Health Science"
     },
         {
       title: "Administrative Block",
-      image: "images/school4.jpg",
+      image: "/images/school4.jpg",
       description: "Adoka College of Health Science"
     },
 
@@ -214,7 +215,7 @@ style={{
 
   {/* Overlay Content */}
   <div style={{ textAlign: "center", maxWidth: "800px", padding: "0 20px" }}>
-  <img src="images/CH10.jpg" alt="School Logo" className="school-logo"
+  <img src="/images/CH10.jpg" alt="School Logo" className="school-logo"
           style={{borderRadius:"50%",width:"40%",height:"30%",marginTop:"0px"}}
     />
 
@@ -289,7 +290,7 @@ style={{
   }}
 >
         
-      <img src="images/cropped-dad.jpg" style={{  
+      <img src="/images/cropped-dad.jpg" style={{  
         height: "280px",     
         // width: "350px",
         // width: "80%",
