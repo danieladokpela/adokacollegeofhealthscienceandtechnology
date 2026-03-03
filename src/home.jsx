@@ -26,43 +26,132 @@ export default function Home() {
 
   const cards = [
     {
-      title: "Administrative Block",
-      image: "/images/school3.jpg",
+      title: "Students Matriculation",
+      image: "/images/matric.jpeg",
       description: "Adoka College of Health Science"
     },
-// 
-    // {
-    //   title: "Community Health Student",
-    //   image: "images/cohgirl.jpg",
-    //   description: "Adoka College of Health Science"
-    // },
-    //     {
-    //   title: "School environment",
-    //   image: "images/CH5.jpg",
-    //   description: "Adoka College of Health Science"
-    // },
-        
-    // {
-    //   title: "School environment",
-    //   image: "images/CH6.jpg",
-    //   description: "Adoka College of Health Science"
-    // },
-    //     {
-    //   title: "School environment",
-    //   image: "images/CH7.jpg",
-    //   description: "Adoka College of Health Science"
-    // },
-    //     {
-    //   title: "School environment",
-    //   image: "images/CH8.jpg",
-    //   description: "Adoka College of Health Science"
-    // },
-    //     {
-    //   title: "School environment",
-    //   image: "images/CH9.jpg",
-    //   description: "Adoka College of Health Science"
-    // },
-// 
+
+    {
+      title: "Students Matriculation",
+      image: "/images/matric1.jpeg",
+      description: "Adoka College of Health Science"
+    },
+    {
+      title: "Students Matriculation",
+      image: "/images/matric2.jpeg",
+      description: "Adoka College of Health Science"
+    },
+    {
+      title: "Students Matriculation",
+      image: "/images/matric3.jpeg",
+      description: "Adoka College of Health Science"
+    },
+    {
+      title: "Students Matriculation",
+      image: "/images/matric4.jpeg",
+      description: "Adoka College of Health Science"
+    },
+    {
+      title: "Students Matriculation",
+      image: "/images/matric5.jpeg",
+      description: "Adoka College of Health Science"
+    },
+    {
+      title: "Students Matriculation",
+      image: "/images/matric6.jpeg",
+      description: "Adoka College of Health Science"
+    },
+    {
+      title: "Students Matriculation",
+      image: "/images/matric7.jpeg",
+      description: "Adoka College of Health Science"
+    },
+    {
+      title: "Students Matriculation",
+      image: "/images/matric8.jpeg",
+      description: "Adoka College of Health Science"
+    },
+    {
+      title: "Students Matriculation",
+      image: "/images/matric9.jpeg",
+      description: "Adoka College of Health Science"
+    },
+    {
+      title: "Students Matriculation",
+      image: "/images/matric10.jpeg",
+      description: "Adoka College of Health Science"
+    },
+    {
+      title: "Students Matriculation",
+      image: "/images/matric11.jpeg",
+      description: "Adoka College of Health Science"
+    },
+    {
+      title: "Students Matriculation",
+      image: "/images/matric12.jpeg",
+      description: "Adoka College of Health Science"
+    },
+    {
+      title: "Students Matriculation",
+      image: "/images/matric13.jpeg",
+      description: "Adoka College of Health Science"
+    },
+    {
+      title: "Students Matriculation",
+      image: "/images/matric14.jpeg",
+      description: "Adoka College of Health Science"
+    },
+    {
+      title: "Students Matriculation",
+      image: "/images/matric15.jpeg",
+      description: "Adoka College of Health Science"
+    },
+    {
+      title: "Students Matriculation",
+      image: "/images/matric16.jpeg",
+      description: "Adoka College of Health Science"
+    },
+    {
+      title: "Students Matriculation",
+      image: "/images/matric17.jpeg",
+      description: "Adoka College of Health Science"
+    },
+    {
+      title: "Students Matriculation",
+      image: "/images/matric18.jpeg",
+      description: "Adoka College of Health Science"
+    },
+    {
+      title: "Students Matriculation",
+      image: "/images/matric19.jpeg",
+      description: "Adoka College of Health Science"
+    },
+    {
+      title: "Students Matriculation",
+      image: "/images/matric20.jpeg",
+      description: "Adoka College of Health Science"
+    },
+    {
+      title: "Students Matriculation",
+      image: "/images/matric21.jpeg",
+      description: "Adoka College of Health Science"
+    },
+    {
+      title: "Students Matriculation",
+      image: "/images/matric22.jpeg",
+      description: "Adoka College of Health Science"
+    },
+    {
+      title: "Students Matriculation",
+      image: "/images/matric23.jpeg",
+      description: "Adoka College of Health Science"
+    },
+    {
+      title: "Students Matriculation",
+      image: "/images/matric24.jpeg",
+      description: "Adoka College of Health Science"
+    },
+
     {
       title: "Graduate",
       image: "/images/graduate2.jpg",
@@ -98,22 +187,13 @@ export default function Home() {
       image: "/images/school1.jpg",
       description: "Adoka College of Health Science"
     },
-    // {
-    //   title: "School environment",
-    //   image: "images/CH9.jpg",
-    //   description: "Adoka College of Health Science"
-    // },
+
     {
       title: "School Logo",
       image: "/images/CH10.jpg",
       description: "Adoka College of Health Science Logo"
     },
 
-    // {
-    //   title: "Enterance",
-    //   image: "images/gate1.jpg",
-    //   description: "Enterance"
-    // },
     {
       title: "Enterance",
       image: "/images/gate2.jpg",
@@ -220,13 +300,11 @@ style={{
     />
 
     <h1 style={{ fontSize: "2.8rem", fontWeight: "700", marginBottom: "1rem",
-      color:"gold",fontFamily:"Sitka Text Semibold", }}>
+      color:"gold",fontFamily:"Sitka Text Semibold",fontStyle:"italic" }}>
       Community Health Care is Our Concern
     </h1>
     <p style={{ fontSize: "1.1rem", lineHeight: "1.6",fontFamily:"Sitka Text Semibold", }}>
-      <em>Stay ahead of the game with continuous updates on diverse topics from around
-      the world. From significant worldwide occurrences to local news stories, we've
-      got it all covered! Keep checking back frequently to stay informed.</em>
+      <em>Our institution is approved and Accredited by the Community health practitioners Board of Nigeria for JCHEW AND CHEW NATIONAL EXAMINATION.</em>
     </p>
   </div>
 </motion.div>
@@ -334,34 +412,32 @@ objectFit: "cover",
       cursor:"pointer",
       lineHeight: "40px",}}><i>Click here to to see what we offer.</i></p>
       <motion.button
-      whileHover={{ scale: 1.1 }}
-      whileTap={{ scale: 0.95 }}
-      transition={{ type: "spring", stiffness: 200 }} 
-      style={{
-         borderRadius: "20px",
-          color: "whitesmoke",
-          marginBottom:"50px",
-          textAlign: "center",
-          cursor: "pointer",
-          width: "120px",
-          height: "50px",
-          border: "2px solid darkslategray",
-          padding: "10px 20px",
-          transition: "all 0.3s ease",
-          display: "inline-block",
+  whileHover={{ scale: 1.1 }}
+  whileTap={{ scale: 0.95 }}
+  transition={{ type: "spring", stiffness: 200 }} 
+  style={{
+    borderRadius: "20px",
+    color: "whitesmoke",
+    marginBottom: "50px",
+    textAlign: "center",
+    cursor: "pointer",
+    width: "120px",
+    height: "50px",
+    border: "2px solid darkslategray",
+    padding: "10px 20px",
+    background: "linear-gradient(to bottom right, #000000, #333333, #000000)",
+    boxShadow: "0 4px 15px rgba(0, 0, 0, 0.6)",
+  }}
+  onClick={() => {
+    window.open(
+      "https://wa.me/2348036008673?text=Hello%20I%20want%20to%20learn%20more%20about%20Adoka%20College",
+      "_blank"
+    );
+  }}
+>
+  Learn More
+</motion.button>
 
-          background: "linear-gradient(to bottom right, #000000, #333333, #000000)", 
-          boxShadow: "0 4px 15px rgba(0, 0, 0, 0.6)",
-        }}
-        onMouseOver={(e) => {
-          e.target.style.backgroundColor = "black";
-          e.target.style.color = "gold";
-        }}
-        onMouseOut={(e) => {
-          e.target.style.backgroundColor = "Navy";
-          e.target.style.color = "whitesmoke";
-        }}
-        >Learn More</motion.button>
       </div>
 
     {/* </section> */}
@@ -402,7 +478,7 @@ objectFit: "cover",
     </div>
     {/* Buttons Section */}
       <div style={{ marginTop: "10px",marginBottom:"10px" }}>
-        <motion.button whileHover={{ scale: 1.1 }}
+        {/* <motion.button whileHover={{ scale: 1.1 }}
   whileTap={{ scale: 0.95 }}
   transition={{ type: "spring", stiffness: 200 }} 
           style={{
@@ -425,12 +501,7 @@ objectFit: "cover",
   e.target.style.color = "whitesmoke";
 }}
 
-
-          // onClick={() => {scrollToTop(); navigate("/glasscard");}}
-          onClick={() => {
-  scrollToTop();
-  window.open("/Login.html", "_blank", "noopener,noreferrer");
-          }}
+  onClick={() => {scrollToTop(); navigate("/ACOHSTLogin.jsx");}}
         >
           Login
         </motion.button>
@@ -456,18 +527,15 @@ objectFit: "cover",
           e.target.style.backgroundColor = "Navy";
           e.target.style.color = "whitesmoke";
         }}
-          // onClick={() => {scrollToTop(); navigate("/glasscard");
+          
 
-  //           onClick={() => {
-  // scrollToTop();
-  // window.open("/SignUp.html", "_blank", "noopener,noreferrer");
   onClick={() => {
   scrollToTop();
   navigate("/ACOHSTSignup");
 }}
         >
           Sign Up
-        </motion.button>
+        </motion.button> */}
       </div>
     {/* </section> */}
     </motion.section>

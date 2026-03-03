@@ -50,7 +50,7 @@ export default function Navbar() {
             Admission
           </Link>
         </li>   
-              <li>
+              {/* <li>
                 <Link to="/Payments" onClick={scrollToTop}>
                   Payments
                 </Link>
@@ -59,7 +59,7 @@ export default function Navbar() {
                 <Link to="/Hostel" onClick={scrollToTop}>
                   Hostel
                 </Link>
-              </li>
+              </li> */}
             </ul>
           )}
         </li>

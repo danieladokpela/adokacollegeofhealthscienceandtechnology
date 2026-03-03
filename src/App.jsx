@@ -8,7 +8,8 @@ import './App.css'
 import './footer.css'
 import Footer from "./footer.jsx"
 import Home from "./home.jsx"
-import ACOHSTSignup from "./ACOHSTSignup";
+// import ACOHSTSignup from "./ACOHSTSignup";
+// import ACOHSTLogin from "./ACOHSTLogin"
 // import AIChatbot from "./chatbox.jsx";
 // import Function from "./function.jsx";
 export default function App() {
@@ -22,9 +23,9 @@ export default function App() {
           <Route path="/about" element={<About />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/Api" element={<API />} />
-          <Route path="/ACOHSTSignup" element={<ACOHSTSignup />} />
+          {/* <Route path="/ACOHSTSignup" element={<ACOHSTLogin />} /> */}
+          {/* <Route path="/ACOHSTSignup" element={<ACOHSTSignup />} /> */}
 
-          
     </Routes>
     <Footer/>
       {/* <AIChatbot /> */}

@@ -51,25 +51,25 @@ export default function About() {
             >
             
                <div>
-                    <h3>Sunday A.</h3>
-                    <img src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="John Doe" style={{width:"100px",borderRadius:"50%"}}/>
+                    <h3>Prof. Sunday Adokpela</h3>
+                    <img src="images/dad.jpg" alt="John Doe" style={{width:"100px",borderRadius:"50%"}}/>
                     <p>Provost</p>
-                    <p>Experience: 10 years</p>
+                    <p>Experience: 4 years</p>
                     <p>Skills: </p>
                </div>
                <div>
-                    <h3>Dr. Ejembi</h3>
-                    <img src="https://www.freehttps://imaghttps://www.pexels.com/photo/man-in-white-dress-shirt-with-black-framed-eyeglasses-reading-a-book-6334484/es.pexels.com/photos/6334484/pexels-photo-6334484.jpegpik.com/free-photo/portrait-male-wearing-cap_12446604.htm#fromView=keyword&page=1&position=2&uuid=90a11e87-6fa2-4a92-afc6-420f116bdb1c&query=20+year+old+man+blackhttps://www.google.com/search?q=porttrait+of+black+23+year+old+ghanaian+boy&sca_esv=4acce884baa46368&udm=2&biw=1480&bih=886&sxsrf=AE3TifNGDeB40t0O72Jvu7hg81BOLUuxkg%3A1761124022932&ei=tp74aOXVOLG0hbIPsbbZ4A0&ved=0ahUKEwjliKueureQAxUxWkEAHTFbFtwQ4dUDCBI&uact=5&oq=porttrait+of+black+23+year+old+ghanaian+boy&gs_lp=Egtnd3Mtd2l6LWltZyIrcG9ydHRyYWl0IG9mIGJsYWNrIDIzIHllYXIgb2xkIGdoYW5haWFuIGJveUj1OlDrBljxLnACeACQAQCYAdACoAG1HKoBCDAuMS4xMS4yuAEDyAEA-AEBmAIAoAIAmAMAiAYBkgcAoAf2BLIHALgHAMIHAMgHAA&sclient=gws-wiz-img#vhid=8T1Le6PMINE4WM&vssid=mosaichttps://www.pexels.com/photo/man-in-white-dress-shirt-with-black-framed-eyeglasses-reading-a-book-6334484/" alt="Jason Bruce" style={{width:"100px",borderRadius:"50%"}}/>
-                    <p>Registrar</p>
-                    <p>Experience: 5 years</p>
-                    <p>Skills:Now Learning</p>
-               </div>
-               <div>
-                    <h3>Adikwu Sunday</h3>
-                    <img src="https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Martin Twumasi" style={{width:"100px",borderRadius:"50%"}}/>
-                    <p>Acting Provost,Director Works & Planning</p>
+                    <h3>Dr. Adikwu Sunday Adokpela</h3>
+                    <img src="" alt="Martin Twumasi" style={{width:"100px",borderRadius:"50%"}}/>
+                    <p>Rector</p>
                     <p>Experience: 12 years</p>
                     <p> Skills: Lecturing, Work Planning</p>
+               </div>
+               <div>
+                    <h3>Dr. Ejembi</h3>
+                    <img src="" alt="Jason Bruce" style={{width:"100px",borderRadius:"50%"}}/>
+                    <p>Registrar</p>
+                    <p>Experience: 10 years</p>
+                    <p>Skills:Now Learning</p>
                </div>
             </div>
         </section>

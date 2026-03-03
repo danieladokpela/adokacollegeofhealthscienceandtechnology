@@ -52,7 +52,7 @@ export default function Footer() {
           <li><Link to="/about" onClick={scrollToTop}>About</Link></li>
           <li><Link to="/admission" onClick={scrollToTop}>Admission</Link></li>
           <li><Link to="/contact" onClick={scrollToTop}>Contact Us</Link></li>
-          <li><Link to="/privacy" onClick={scrollToTop}>Privacy Policy</Link></li>
+          {/* <li><Link to="/privacy" onClick={scrollToTop}>Privacy Policy</Link></li> */}
         </ul>
       </div>
 
@@ -72,13 +72,26 @@ export default function Footer() {
         </ul>
       </div>
       
-      {/* Social Media */}
+        {/* Social Media */}
       <div className="footer-section">
         <h3 className="footer-title">Follow Us</h3>
         <div className="social-icons">
-          <a href="https://facebook.com" target="_blank"><FaFacebook /></a>
-          <a href="https://wa.me/2348036008673" target="_blank"><FaWhatsapp /></a>
-        </div>
+  <a 
+    href="https://web.facebook.com/profile.php?id=100078674626567" 
+    target="_blank" 
+    rel="noopener noreferrer"
+  >
+    <FaFacebook />
+  </a>
+
+  <a 
+    href="https://wa.me/2348036008673" 
+    target="_blank" 
+    rel="noopener noreferrer"
+  >
+    <FaWhatsapp />
+  </a>
+</div>
       </div>
 
       {/* Bottom Bar */}
